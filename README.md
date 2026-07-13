@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Gallery — Flutter
 
 A pixel-faithful clone of UI Gallery app built with Flutter. Works on Android & iOS.
@@ -102,7 +101,3 @@ lib/
 - `provider` — state management
 - `share_plus` — sharing files
 - `permission_handler` — runtime permissions
-=======
-# Gallary
-A high-performance Flutter Gallery app showcasing clean architecture, state management with Provider, optimized media loading, album organization, favorites, secure private folders, and an intuitive Material Design UI.
->>>>>>> 5d60c5d7e76794f46a1e1229dc16f9f1d52778b6
