@@ -1,0 +1,74 @@
+name: gallery
+description: A complete Gallery for Android/iOS
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+  flutter: ">=3.10.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  
+  local_auth: ^2.3.0          # fingerprint/biometric + device PIN fallback
+  flutter_secure_storage: ^9.2.2  # store custom password securely
+  path_provider: ^2.1.4   
+  crypto: ^3.0.5       # for the private folder location
+
+  # Media & Permissions
+  photo_manager: ^3.9.0
+  photo_manager_image_provider: ^2.2.0
+  photo_view: ^0.15.0 
+  permission_handler: ^11.3.1
+
+  # UI & Animations
+  flutter_staggered_grid_view: ^0.7.0
+  animations: ^2.0.11
+  shimmer: ^3.0.0
+  flutter_animate: ^4.5.0
+
+  # Video Player
+  video_player: ^2.9.1
+  chewie: ^1.8.5
+
+  # State Management
+  provider: ^6.1.2
+  flutter_riverpod: ^2.5.1
+
+  # Image Handling
+  cached_network_image: ^3.3.1
+  extended_image: ^8.3.0
+  
+
+  # Storage & Preferences
+  shared_preferences: ^2.2.3
+  sqflite: ^2.3.3+1
+  path: ^1.9.0
+
+  # Utilities
+  intl: ^0.19.0
+  collection: ^1.18.0
+  uuid: ^4.4.0
+  rxdart: ^0.27.7
+
+  # Icons & Fonts
+  cupertino_icons: ^1.0.8
+  material_design_icons_flutter: ^7.0.7296
+
+  # Share & Actions
+  share_plus: ^9.0.0
+  image_cropper: ^8.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  build_runner: ^2.4.9
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/icons/i1.jpg
